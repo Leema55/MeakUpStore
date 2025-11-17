@@ -1,0 +1,131 @@
+
+body{
+  background-color: #89d4d8;
+
+}
+
+nav.navbar {
+  background-color: #044343 !important; /* لون الخلفية */
+}
+
+nav.navbar a.nav-link {
+  color: white !important; /* لون الروابط */
+}
+
+nav.navbar a.nav-link:hover {
+  color: #ffd740 !important; /* لون الهفر */
+}
+
+nav.navbar .btn-outline-success {
+  color: white !important;
+  border-color: white !important;
+}
+
+nav.navbar .btn-outline-success:hover {
+  background-color: white !important;
+  color: #4a148c !important;
+}
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+.nav-item
+    {
+        color: #4a148c;
+    }
+
+.card-img-top {
+  width: 100%;      /* عرض كامل للكارد */
+  height: 250px;    /* ارتفاع ثابت */
+  object-fit: cover; /* يقص الصورة بشكل جميل بدون تشوه */
+  border-radius: 8px 8px 0 0; /* اختيارياً، لتنعيم حواف الصور */
+}
+
+
+.card-title:nth-of-type(1) {
+  color: #9a45bf; /* Blusher - أحمر وردي */
+}
+
+.card-text{
+    color: rgb(13, 93, 93);
+}
+
+.text-center{
+  color: rgb(90, 235, 90);
+}
+
+
+.btn-primary{
+  background-color: #2c9298; /* اللون الجديد */
+  border-color: rgb(102, 20, 132);    /* نفس اللون للحدود */
+  color: white;             /* لون الخط */
+}
+
+.btn-danger{
+  background-color: #2c9298; /* اللون الجديد */
+  border-color: rgb(102, 20, 132);    /* نفس اللون للحدود */
+  color: white; 
+  
+}
+
+.btn-primary-100
+{
+   background-color: #54186b; /* اللون الجديد */
+  border-color: rgb(102, 20, 132);    /* نفس اللون للحدود */
+  color: white;   
+}
+ .logout-card {
+      background-color: #fff;
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      text-align: center;
+      max-width: 400px;
+    }
+
+    .logout-card h1 {
+      font-size: 2rem;
+      color:  #2c9298;
+      margin-bottom: 15px;
+    }
+
+    .logout-card p {
+      color: #6c757d;
+      margin-bottom: 25px;
+    }
+
+    .logout-card .btn-primary {
+      background-color: #54186b; 
+      border-color: #54186b; 
+    }
+
+    .logout-card .btn-primary:hover {
+      background-color: #54186b; 
+      border-color: #54186b; 
+    }
+
+.btn-primary {
+    background-color: #3c5e6d !important;
+    border-color: #784997 !important;
+}
+
+/* خلفية صندوق اللوجين */
+.modal-content {
+    background-color: #f3e8ff; /* بنفسجي فاتح */
+    border-radius: 12px;        /* حواف مدورة */
+    border: 2px solid #6f42c1;  /* إطار بنفسجي داكن */
+}
+
+
+.modal-header
+{
+    background-color: #9473b8; /* بنفسجي فاتح */
+    /* border-radius: 12px;  */
+    /* border: 2px solid #6f42c1 */
+}
+
+.modal-body 
+{
+  background-color: #f3e8ff; /* بنفسجي فاتح */
+  
+
+}
